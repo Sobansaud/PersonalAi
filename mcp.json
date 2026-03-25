@@ -28,7 +28,7 @@
     }
   ],
   "config": {
-    "credentialsPath": "./client_secret_940024157197-l35vvk4ibei25t5dolopjm0gmnc03t1m.apps.googleusercontent.com.json",
+    "credentialsPath": "",
     "plansDir": "./Plans",
     "authRequired": true
   }
