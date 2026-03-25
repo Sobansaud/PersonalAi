@@ -1,0 +1,35 @@
+{
+  "servers": [
+    {
+      "name": "Email MCP Server",
+      "id": "email-mcp",
+      "type": "mcp",
+      "port": 3001,
+      "path": "./mcp_servers/email-mcp/index.js",
+      "capabilities": [
+        "draft emails via Gmail API",
+        "send emails via Gmail API with credentials.json",
+        "save draft as .md in /Plans/email_draft_[date].md",
+        "send only after HITL approval"
+      ],
+      "status": "active",
+      "version": "1.0.0"
+    },
+    {
+      "name": "Browser MCP",
+      "id": "browser-mcp",
+      "type": "mcp",
+      "command": "npx",
+      "args": ["-y", "@anthropic/browser-mcp"],
+      "status": "active",
+      "env": {
+        "HEADLESS": "true"
+      }
+    }
+  ],
+  "config": {
+    "credentialsPath": "./client_secret_940024157197-l35vvk4ibei25t5dolopjm0gmnc03t1m.apps.googleusercontent.com.json",
+    "plansDir": "./Plans",
+    "authRequired": true
+  }
+}
