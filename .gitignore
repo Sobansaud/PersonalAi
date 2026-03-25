@@ -157,11 +157,17 @@ Thumbs.db
 ehthumbs.db
 Desktop.ini
 
+# Secrets and Credentials
+token.json
+client_secret_*.json
+credentials*.json
+*.json
+!mcp.json
+!package.json
+
 # Project Specific
 Logs/
 session/
-token.json
-client_secret_*.json
 .obsidian/
 node_modules/
 .vscode/
